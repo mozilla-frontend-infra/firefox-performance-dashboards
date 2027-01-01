@@ -4291,10 +4291,10 @@ eslint-plugin-react@^7.37.4:
     string.prototype.matchall "^4.0.12"
     string.prototype.repeat "^1.0.0"
 
-eslint-plugin-testing-library@^7.16.2:
-  version "7.16.3"
-  resolved "https://registry.yarnpkg.com/eslint-plugin-testing-library/-/eslint-plugin-testing-library-7.16.3.tgz#01ad3053d50bd4411b821eff7887208d2b027056"
-  integrity sha512-h1c8GVno1HzqQadJh1P5FS2hj5lWZV/MpqYYmnt/XQiylC85noUVT4vRE243FDCG1G4Qt5a+awLBO3GTfNb/fQ==
+eslint-plugin-testing-library@^7.16.4:
+  version "7.16.4"
+  resolved "https://registry.yarnpkg.com/eslint-plugin-testing-library/-/eslint-plugin-testing-library-7.16.4.tgz#5a5533b155b2254a97194abe340e41e4ae1fbbe1"
+  integrity sha512-EhbkoezsHfx7rYpfAu6pn9CsAtbEHeDG+UgioIX4OUb7acIyDqT0Y9Qp61Q1yvJZy8t5hMfRyctFzIqLDVQ/tA==
   dependencies:
     "@typescript-eslint/scope-manager" "^8.56.0"
     "@typescript-eslint/utils" "^8.56.0"
